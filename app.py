@@ -12,3 +12,11 @@ def index():
 @app.get('/health')
 def health():
     return jsonify(status='ok')
+
+# Route volontairement vulnerable, branche de test uniquement.
+import subprocess
+from flask import request
+@app.get('/test-command')
+def test_command():
+    subprocess.call(request.args['cmd'], shell=True)
+    return 'test'
