@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.git
+.github
+nginx/
+preuves/
+lab-tools/
+Dockerfile.risque
+README.md
