@@ -9,3 +9,5 @@ Le certificat est auto-signé et limité au laboratoire. `curl -k` sert uniqueme
 Le workflow `securite` vérifie les secrets, le code, les dépendances et l'image. Les scénarios de défaut sont isolés sur leurs branches et ne doivent pas être fusionnés.
 
 `Dockerfile.risque` est un support local de comparaison, exclu du dépôt. Les clés qu'il contient sont des valeurs factices du sujet.
+
+Validation CI : scenario 2, detection d’une cle factice.
