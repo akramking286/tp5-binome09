@@ -13,5 +13,5 @@ def index():
 def health():
     return jsonify(status='ok')
 
-# Valeur factice de demonstration, sans compte associe.
-GITHUB_PAT = "ghp_kFqk60ibG2zcUKSOOTqe3Oxu1BQ9zqNV4AXP"
+# Valeur factice, sans compte associe ; ajout pour tester Gitleaks.
+GITHUB_PAT = "ghp_lcTifXssK8qSxorIu2RnFc4HCNbnbhmq8wHI"
